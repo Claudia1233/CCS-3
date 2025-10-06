@@ -1,0 +1,14 @@
+/* Estilos para encabezados h1, h2, h3 */
+h1, h2, h3 {
+    color: blue;          /* color personalizado */
+    font-size: 2em;       /* tamaño personalizado */
+}
+
+/* Estilos para párrafos */
+p {
+    margin-left: 10%;
+    margin-right: 10%;
+    text-align: justify;  /* mantiene el texto justificado */
+    color: black;         /* color básico para el texto */
+    background-color: lightyellow; /* fondo suave */
+}
